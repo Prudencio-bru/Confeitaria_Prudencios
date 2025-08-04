@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="PT-BR">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prudencio's</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <nav class="navbar-cabeçalho">
+            <div class="navbar-logo">
+                <img src="../static/img/logo.png" alt="Logo">
+                <h1>Prudencio's</h1>
+            </div>
+            <div class="navbar-itens">
+                <a href="{{ url_for('login') }}"><img src="../static/img/profile.png" alt="Minha Conta"></a> <!--Botão de Login-->
+                <a href=""><img src="../static/img/shopping-cart.png" alt="Meu Carrinho"></a> <!--Botão de Carrinho-->
+            </div>
+        </nav>
+        <nav class="navbar-navegação">
+            <a href="#home">Ínicio</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#destaques">Destaques</a>
+            <a href="#contato">Contato</a>
+            <a href="">Loja Online</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero-section" id="home">
+            <div class="carousel-container">
+                <div class="carousel-slides" id="carousel-slides">
+                    <div class="slide active">
+                        <img src="https://images.pexels.com/photos/890577/pexels-photo-890577.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Cookies Artesanais">
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide">
+                        <img src="../static/img/img3-carrossel.png" alt="Empadinhas">
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.pexels.com/photos/1721932/pexels-photo-1721932.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Bolos Gelados">
+                        <div class="slide-overlay"></div>
+                    </div>
+                    <div class="slide">
+                        <img src="https://images.pexels.com/photos/1721932/pexels-photo-1721932.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Tortas Especiais">
+                        <div class="slide-overlay"></div>
+                    </div>
+                </div>
+                
+                <div class="hero-content">
+                    <h1>Bem-vindos à Prudencio's</h1>
+                    <p>Doces artesanais feitos com amor e tradição</p>
+                    <div class="hero-buttons">
+                        <a href="loja.html" class="btn-primary">
+                            Ver Produtos <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <button class="btn-secondary">Fazer Encomenda</button>
+                    </div>
+                </div>
+
+                <div class="carousel-indicators" id="carousel-indicators">
+                    <button class="indicator active" data-slide="0"></button>
+                    <button class="indicator" data-slide="1"></button>
+                    <button class="indicator" data-slide="2"></button>
+                    <button class="indicator" data-slide="3"></button>
+                </div>
+            </div>
+        </section>
+         <section class="features-section">
+            <div class="container">
+                <h2>Por que escolher a Prudencio's?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <img src="../static/img/strawberries.png" alt="">
+                        </div>
+                        <h3>Produtos Frescos</h3>
+                        <p>Todos os nossos produtos são feitos diariamente com ingredientes frescos e selecionados</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <img src="../static/img/badge.png" alt="">
+                        </div>
+                        <h3>Qualidade Premium</h3>
+                        <p>Receitas tradicionais e técnicas artesanais para garantir a melhor qualidade</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <img src="../static/img/heart.png" alt="">
+                        </div>
+                        <h3>Feito com Amor</h3>
+                        <p>Cada produto é preparado com carinho e dedicação pela nossa equipe especializada</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="sobre" id="sobre">
+            <div class="sobre-imagem">
+                <img src="../static/img/creme-brulee.jpeg" alt="creme brulle">
+            </div>
+            <div class="sobre-texto">
+                <div class="titulo-sobre">
+                    <h1>Sobre</h1>
+                    <hr>
+                </div>
+                <div class="paragrafos-sobre">
+                    <p>  Na Prudencio’s nosso foco vai além criar sabores; nós transformamos ingredientes em momentos inesquecíveis! </p>
+                    <p>  Aqui você vai encontrar produtos de qualidade, desde deliciosos doces até maravilhosos salgados. Tudo feito com produtos de alta qualidade e por  profissionais apaixonados pelo que fazem.</p>
+                    <p>  Embora ainda não tenhamos loja física, levamos nossos produtos até você! Faça seu pedido pelo nosso site, iFood ou diretamente pelo WhatsApp. Atendemos com entregas em Guarulhos e em algumas regiões de São Paulo.</p>
+                </div>
+            </div>
+        </section>
+        <section class="produtos-destaque" id="destaques">
+            <div class="titulo-produtos-destaque">
+                <h1>Produtos em Destaque</h1>
+                <hr>
+            </div>
+            <div class="produtos-lista">
+                <div class="produto-item">
+                    <img src="../static/img/creme-brulee.jpeg" alt="Produto 1">
+                    <h3>Crème Brûllé de Frutas Vermelhas</h3>
+                    <p class="descricao">Uma deliciosa sobremesa clássica francesa com um recheio de frutas vermelhas.</p>
+                    <p class="preco">A partir de 21,90</p>
+                </div>
+                <div class="produto-item">
+                    <img src="../static/img/cookie-ninho-com-nutella.jpeg" alt="Produto 2">
+                    <h3>Cookie de Ninho <br>com Nutella</h3>
+                    <p class="descricao">Cookie artesanal com gotas de chocolate branco recheado com nutella e ninho </p>
+                    <p class="preco">A partir de R$19,90</p>
+                </div>
+                <div class="produto-item">
+                    <img src="../static/img/empadão-carne-seca.jpeg" alt="Produto 3">
+                    <h3>Empadão de <br>Carne Seca</h3>
+                    <p class="descricao">Ótimo para refeições rápidas, nosso empadão tem uma massa leve e um super recheio de carne seca</p>
+                    <p class="preco">A partir de R$22,90</p>
+                </div>
+            </div>
+            <div class="botao-container">
+                <a href="" class="botao-visualizar-produtos">Ver mais produtos</a>
+            </div>
+        </section>
+        <section class="contato" id="contato">
+            <h3>Faça Sua Encomenda</h3>
+            <p>Entre em contato conosco para encomendas especiais de bolos e tortas</p>
+            <div class="botoes-contato-container">
+                <a href="">WhatsApp: (11)97297-8069</a>
+                <a href="">Instagram: @prudenciosdocesartesanais</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section about">
+                <p>&copy; 2023 Prudencio's. Todos os direitos reservados.</p>
+                <p>Desenvolvido por Bruna Prudencio</p>
+            </div>
+            <div class="footer-section links">
+                <h4>Navegue</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#destaques">Destaques</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="#">Loja Online</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact-info">
+                <h4>Fale Conosco</h4>
+                <ul>
+                    <li><a href="https://www.instagram.com/prudenciosdocesartesanais" target="_blank">Instagram: @prudenciosdocesartesanais</a></li>
+                    <li><a href="https://wa.me/5511972978069" target="_blank">WhatsApp: (11)97297-8069</a></li>
+                    <li><a href="#" target="_blank">Ifood: Prudencio's - Doces e Salgados</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <script src="../static/js/carrossel.js"></script>
+</body>
+</html>

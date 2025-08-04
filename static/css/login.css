@@ -1,0 +1,395 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Great+Vibes&family=Imperial+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Questrial&display=swap');
+
+body {
+    background-color: #ffe2dc;
+    margin: 0;
+    font-family: "Questrial", sans-serif;
+    min-height: 100vh; /* Garante que o body ocupe no mínimo 100% da altura da viewport */
+    display: flex; /* Transforma o body em um container flex */
+    flex-direction: column; /* Organiza os itens filhos (header, container, footer) em coluna */
+    /* Removido: justify-content: center; align-items: center; e padding: 20px; */
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+.container {
+    flex-grow: 1; /* Permite que este container ocupe todo o espaço disponível entre o header e o footer */
+    width: 100%; /* Garante que ele se estenda por toda a largura */
+    display: flex; /* Usa flexbox para centralizar o .box */
+    justify-content: center;
+    align-items: flex-start; /* Alinha o conteúdo ao topo, não ao centro verticalmente */
+    padding: 20px; /* Adiciona o padding aqui para o conteúdo, permitindo que o footer seja full-width */
+    box-sizing: border-box;
+}
+
+/*Container principal*/
+.box {
+    display: flex;
+    flex-wrap: wrap; /* se a tela for pequena o container será quebrado em dois*/
+    width: 828px;
+    max-width: 100%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 20px 0;
+    margin-top: 200px;
+    margin-bottom: 100px;
+}
+
+/*Parte da box de login(parte esquerda)*/
+.box-login {
+    background-color: white;
+    width: 200px;
+    flex: 1 1 400px; /*Para encolher em telas menores*/
+    height: auto;
+    min-height: 580px; /*Ajusta a altura em telas menores*/
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+.form-login {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+}
+
+.form-login input {
+    height: 48px;
+    width: 100%;
+    border-radius: 10px;
+    padding: 0 15px;
+    box-sizing: border-box;
+    font-size: 1rem;
+    color: #000000;
+    border: 1px solid rgb(97, 94, 94);
+}
+
+.form-login input:focus {
+    outline: none; /*Remove a borda de foco padrão do navegador*/
+    box-shadow: 0 0 0 3px rgba(255, 189, 175, 0.5);
+}
+
+.campos-input {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.campos-input label {
+    margin-bottom: 8px;
+    font-size: 1rem;
+    color: #555;
+}
+
+.section-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    font-size: 0.9rem;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.remember-me{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.remember-me input {
+    accent-color: #ffb8ab;
+}
+
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin: 0;
+}
+
+.section-options a {
+    color: black;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.section-options a:hover{
+    color: #d47a6a;
+}
+
+.botao {
+    display: flex;
+    justify-content: center;
+}
+
+.botao button{
+    background-color: #ffb8ab;
+    height: 50px;
+    width: 100%;
+    max-width: 280px;
+    border: none;
+    border-radius: 45px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 10px;
+}
+
+.botao button:hover {
+    background-color: #d47a6a;
+    transform: translateY(-2px);
+}
+
+.separator {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 3px 0; 
+    color: #888;
+}
+
+.separator::before,
+.separator::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #ccc; 
+}
+
+.separator:not(:empty)::before {
+    margin-right: .5em; 
+}
+
+.separator:not(:empty)::after {
+    margin-left: .5em; 
+}
+
+.button-google {
+    width: 100%; 
+    display: flex;
+    justify-content: center; /
+}
+
+.btn-google {
+    background-color: #ffffff; 
+    color: #4285F4; 
+    border: 1px solid #ddd; 
+    border-radius: 45px; 
+    height: 50px;
+    width: 100%; 
+    max-width: 280px; 
+    display: flex; 
+    align-items: center;
+    justify-content: center; 
+    gap: 10px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-google img {
+    height: 24px; 
+    width: 24px;
+}
+
+.btn-google:hover {
+    background-color: #f5f5f5;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); 
+}
+
+.btn-google:active {
+    background-color: #e0e0e0;
+    box-shadow: none;
+}
+
+/*Box Sem Conta (parte direita)*/
+.box-semConta {
+    background-color: #eca89c6e;
+    width: 414px;
+    flex: 1 1 400px; /*Encolher em telas menores*/
+    height: auto;
+    min-height: 580px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/*Titulos: Login e Bem Vindo*/
+.titulo{
+    font-family: "Imperial Script", cursive;
+    font-size: 3.7rem;
+    text-align: center;
+    margin-bottom: 18px;
+    margin-top: 15px;
+}
+
+.botao-criarConta {
+    display: flex;
+    justify-content: center;
+    margin-top: 56px;
+}
+
+.botao-criarConta a {
+    text-decoration: none;
+    color: black;
+    font-size: 1.1rem;
+}
+
+.flash-message {
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+.flash-success { 
+    background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; 
+}
+
+.flash-danger { 
+    background-color: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; 
+}
+
+.flash-info { 
+    background-color: #d1ecf1; color: #0c5460; border: 1px solid #bee5eb; 
+}
+
+.flash-warning { 
+    background-color: #fff3cd; color: #856404; border: 1px solid #ffeeba; 
+}
+
+.btn-criar-conta {
+    display: flex;
+    justify-content: center;
+    background-color: white;
+    border-radius: 45px;
+    height: 50px;
+    width: 280px;
+    align-items: center;
+    text-align: center;
+}
+
+.bnt-criar-conta:hover {
+    background-color: #bdb5b3;
+    transform: translateY(-2px);
+}
+
+/*Ajuste para telas menores que 850px*/
+@media screen and (max-width: 850px) {
+    body {
+        padding: 15px;
+    }
+    
+    .box {
+        flex-direction: column; 
+        width: 95%; 
+        max-width: 450px; 
+
+        margin: 40px auto; 
+    }
+
+    .box-login,
+    .box-semConta {
+        width: 100%; 
+        height: auto; 
+        min-height: 480px;
+        padding: 25px 20px; 
+        border-radius: 0; 
+    }
+
+    .box-login {
+        border-bottom-left-radius: 0; 
+        border-bottom-right-radius: 0;
+        border-top-left-radius: 15px; 
+        border-top-right-radius: 15px;
+    }
+
+    .box-semConta {
+        border-top-left-radius: 0;
+        border-top-right-radius: 0;
+        border-bottom-left-radius: 15px; 
+        border-bottom-right-radius: 15px;
+        margin-top: -1px; 
+    }
+
+    .titulo {
+        font-size: 2.8rem; 
+        margin-bottom: 20px;
+    }
+
+    .form-login {
+        max-width: 320px; 
+    }
+
+     .section-options {
+        flex-direction: column;
+        align-items: flex-start; 
+        gap: 10px; 
+    }
+}
+
+/*Ajuste para telas menores que 400px*/
+@media screen and (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+    
+    .box {
+        width: 100%;
+        margin: 15px auto;
+    }
+
+    .box-login,
+    .box-semConta {
+        min-height: 400px; 
+        padding: 20px 15px; 
+    }
+
+    .titulo {
+        font-size: 2.2rem;
+        margin-bottom: 15px;
+    }
+
+    .form-login input {
+        height: 45px; 
+    }
+
+     .login-button-container button,
+    .create-account-button-container button,
+    .btn-google {
+        height: 48px; 
+        font-size: 1rem;
+        max-width: 100%;
+        padding: 0 10px; 
+    }
+
+    .btn-google img {
+        height: 20px;
+        width: 20px;
+    }
+
+    .separator {
+        margin: 15px 0; 
+    }
+}
+
+/*Telas extremamente pequenas, menores que 360px*/
+@media screen and (max-width: 320px) {
+    .titulo {
+        font-size: 1.8rem;
+    }
+}
+
+
+

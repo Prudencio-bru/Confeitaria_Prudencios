@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../static/css/client_profile.css">
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <nav class="navbar-cabeçalho">
+            <div class="navbar-logo">
+                <img src="../static/img/logo.png" alt="Logo">
+                <h1>Prudencio's</h1>
+            </div>
+            <div class="navbar-itens">
+                <a href="{{ url_for('login') }}"><img src="../static/img/profile.png" alt="Minha Conta"></a> <!--Botão de Login-->
+                <a href=""><img src="../static/img/shopping-cart.png" alt="Meu Carrinho"></a> <!--Botão de Carrinho-->
+            </div>
+        </nav>
+        <nav class="navbar-navegação">
+            <a href="{{ url_for('index') }}">Ínicio</a>
+            <a href="{{ url_for('index', _anchor='sobre') }}">Sobre</a>
+            <a href="{{ url_for('index', _anchor='destaques') }}">Destaques</a>
+            <a href="{{ url_for('index', _anchor='contato') }}">Contato</a>
+            <a href="">Loja Online</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Bem vindo ao perfil de cliente</h1>
+        <a href="{{ url_for('logout') }}" class="btn-logout">Sair</a>
+    </main>
+</body>
+</html>

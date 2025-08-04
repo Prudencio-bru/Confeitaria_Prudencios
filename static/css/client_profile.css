@@ -1,0 +1,21 @@
+.btn-logout {
+        display: inline-block;
+        background-color: #e74c3c; /* Cor vermelha para logout */
+        color: white;
+        padding: 10px 15px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        text-decoration: none;
+        text-align: center;
+        transition: background-color 0.3s ease;
+        margin-top: 10px; /* Espaçamento opcional */
+    }
+    .btn-logout:hover {
+        background-color: #c0392b;
+    }
+
+
+main {
+    margin-top: 200px;
+}

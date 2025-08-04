@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+    <link rel="stylesheet" href="../static/css/register.css">
+</head>
+<body>
+    <header class="navbar">
+        <nav class="navbar-cabeçalho">
+            <div class="navbar-logo">
+                <img src="../static/img/logo.png" alt="Logo">
+                <h1>Prudencio's</h1>
+            </div>
+            <div class="navbar-itens">
+                <a href="{{ url_for('login') }}"><img src="../static/img/profile.png" alt="Minha Conta"></a> <!--Botão de Login-->
+                <a href=""><img src="../static/img/shopping-cart.png" alt="Meu Carrinho"></a> <!--Botão de Carrinho-->
+            </div>
+        </nav>
+        <nav class="navbar-navegação">
+            <a href="{{ url_for('index') }}">Ínicio</a>
+            <a href="{{ url_for('index', _anchor='sobre') }}">Sobre</a>
+            <a href="{{ url_for('index', _anchor='destaques') }}">Destaques</a>
+            <a href="{{ url_for('index', _anchor='contato') }}">Contato</a>
+            <a href="">Loja Online</a>
+        </nav>
+    </header>
+    <main class="box-cadastro">
+        <h1>Cadastro</h1>
+        <form name="form-cadastro" method="POST" class="form-cadastro">
+            <div class="campos-form">
+                <section class="dados-pessoais">
+                    <div class="campos-input">
+                        <label for="nome">Nome Completo:</label>
+                        <input type="text" name="nome" id="nome" required>
+                    </div>
+                    <div class="campos-input">
+                        <label for="email">Email:</label>
+                        <input type="email" name="email" id="email" required>
+                    </div>
+                    <div class="campos-input">
+                        <label for="telefone">Celular:</label>
+                        <input type="tel" name="telefone" id="telefone" required>
+                    </div>
+                    <div class="campos-input">
+                        <label for="nascimento">Data de Nascimento:</label>
+                        <input type="date" name="nascimento" id="nascimento" required>
+                    </div>
+                    <div class="campos-input">
+                        <label for="senha">Senha:</label>
+                        <input type="password" name="senha" id="senha" required>
+                    </div>
+                    <div class="campos-input">
+                        <label for="confirmar-senha">Confirme a senha:</label>
+                        <input type="password" name="confirmar-senha" id="confirmar-senha" required>
+                    </div>
+            </div>
+            <div class="botao-cadastrar">
+                <button>Cadastrar</button>
+            </div>
+        </form>
+    </main>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section about">
+                <p>&copy; 2023 Prudencio's. Todos os direitos reservados.</p>
+                <p>Desenvolvido por Bruna Prudencio</p>
+            </div>
+            <div class="footer-section links">
+                <h4>Navegue</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#destaques">Destaques</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                    <li><a href="#">Loja Online</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact-info">
+                <h4>Fale Conosco</h4>
+                <ul>
+                    <li><a href="https://www.instagram.com/prudenciosdocesartesanais" target="_blank">Instagram: @prudenciosdocesartesanais</a></li>
+                    <li><a href="https://wa.me/5511972978069" target="_blank">WhatsApp: (11)97297-8069</a></li>
+                    <li><a href="#" target="_blank">Ifood: Prudencio's - Doces e Salgados</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

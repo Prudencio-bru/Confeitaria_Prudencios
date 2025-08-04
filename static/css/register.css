@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Great+Vibes&family=Imperial+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Questrial&display=swap');
+
+body {
+    /* ... outras propriedades ... */
+    display: flex;
+    flex-direction: column; /* Altera a direção dos itens para coluna */
+    /* Remova ou comente a linha abaixo para que o rodapé não suba */
+    /* align-items: center; */ 
+    min-height: 100vh; /* Mantém o body ocupando a altura total da tela */
+    justify-content: flex-start; /* Alinha os itens no início da coluna */
+}
+
+.box-cadastro {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    /* Largura fixa do container do cadastro */
+    max-width: 380px; /* Definido como 400px */
+    width: 95%; /* Mantém a responsividade em telas muito pequenas */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px 30px;
+    margin: auto;
+    margin-top: 200px;
+}
+
+.box-cadastro h1 {
+    font-family: "Imperial Script", cursive;
+    font-size: clamp(2rem, 5vw, 2.8rem); /* Ajustado para se adequar à largura menor */
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 15px;
+    color: #333;
+}
+
+.form-cadastro {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 0 auto;
+    gap: 10px; /* Espaçamento entre os campos ainda menor */
+}
+
+.form-cadastro input {
+    /* Altura e padding menores para os inputs */
+    height: 40px; /* Reduzido de 38px para 35px */
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #353231;
+    padding: 0 10px; /* Padding horizontal reduzido */
+    box-sizing: border-box;
+    font-size: 0.85rem; /* Fonte dos inputs ainda menor */
+    color: #333;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-cadastro input:focus {
+    border-color: #ff6f5d;
+    box-shadow: 0 0 0 3px rgba(255, 184, 171, 0.5);
+}
+
+.campos-form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0 0%;
+    gap: 10px; /* Espaçamento entre as colunas dos campos ainda menor */
+}
+
+.campos-input {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 100%; /* Mantido em uma única coluna para essa largura */
+    min-width: unset;
+}
+
+.campos-input label {
+    margin-bottom: 5px; /* Margem do label ainda mais reduzida */
+    font-size: 0.85rem; /* Fonte do label ainda menor */
+    color: #555;
+    font-weight: 500;
+}
+
+.dados-pessoais, .endereco {
+    display: flex;
+    flex-direction: column;
+    gap: 10px; /* Espaçamento interno ainda menor */
+    flex: 1 1 100%;
+}
+
+.botao-cadastrar {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    padding-bottom: 15px;
+}
+
+.botao-cadastrar button{
+    background-color: #ffb8ab;
+    /* Altura e largura do botão ajustadas */
+    height: 40px; /* Reduzido de 45px para 40px */
+    width: clamp(120px, 60vw, 180px); /* Ajustado para se adequar ao novo tamanho do container */
+    border: none;
+    border-radius: 45px;
+    font-size: 0.95rem; /* Fonte do botão ligeiramente menor */
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    margin-top: 15px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.botao-cadastrar button:hover {
+    background-color: #ff9b8e;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.botao-cadastrar button:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    width: 100%; /* Garante que o rodapé ocupe toda a largura */
+    margin-top: 40px; /* Adiciona um espaço acima do rodapé */
+}
+
+/* Media Queries para responsividade */
+@media (max-width: 768px) {
+    .campos-form {
+        padding: 0 10px; /* Ajuste para preenchimento em telas menores */
+    }
+}
+
+/* Para telas muito pequenas (smartphones pequenos) */
+@media (max-width: 480px) {
+    body {
+        padding: 8px;
+    }
+
+    .box-cadastro {
+        padding: 15px;
+    }
+
+    .box-cadastro h1 {
+        font-size: 1.6rem; /* Título menor em telas muito pequenas */
+        margin-bottom: 12px;
+    }
+
+    .form-cadastro input {
+        height: 32px; /* Inputs ainda menores para telas ultra pequenas */
+        font-size: 0.8rem; /* Fonte dos inputs menor */
+    }
+
+    .campos-input label {
+        font-size: 0.8rem; /* Fonte dos labels menor */
+        margin-bottom: 4px;
+    }
+
+    .botao-cadastrar button {
+        height: 38px; /* Botão ainda menor */
+        font-size: 0.9rem; /* Fonte do botão menor */
+        width: clamp(110px, 60vw, 160px);
+    }
+}
